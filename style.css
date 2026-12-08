@@ -1,0 +1,113 @@
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#f7f9fc;color:#172b46;font:15px/1.65 "Inter","Microsoft YaHei","PingFang SC",Arial,sans-serif;letter-spacing:.01em}button,input,select{font:inherit;color:inherit}button,a,select{touch-action:manipulation}a{color:inherit;text-decoration:none}button,.btn,select{cursor:pointer}button,.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:44px;padding:9px 17px;border:1px solid #d7e0ea;border-radius:9px;background:white;font-weight:600}button:hover,.btn:hover{border-color:#819fd6;background:#f1f5ff}button:disabled{opacity:.48;cursor:default}.primary,.primary:hover{background:#2457d8;color:white;border-color:#2457d8}.primary:hover{background:#1a46b6}.skip{position:fixed;left:-100vw;top:4px;z-index:9;background:white;padding:10px}.skip:focus{left:8px}:focus-visible{outline:3px solid #4679e8;outline-offset:3px}header{background:white;border-bottom:1px solid #dfe5ee}.headwrap,main,footer{width:min(1100px,calc(100% - 64px));margin:auto}.headwrap{display:flex;align-items:center;min-height:72px;gap:14px}.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:23px;letter-spacing:.05em}.brand-sub{border-left:1px solid #d8e1ed;padding-left:15px;font-size:13px;color:#60718a}.headwrap nav{display:flex;align-self:stretch;align-items:stretch;gap:26px;margin-left:auto}.headwrap nav a{display:grid;place-items:center;position:relative;font-weight:600;color:#58677e;font-size:14px}.headwrap nav a.on{color:#2055ce}.headwrap nav a.on:after{content:"";position:absolute;bottom:0;left:0;right:0;height:3px;border-radius:4px;background:#285cde}.device{display:flex;align-items:center;gap:7px;margin-left:20px;padding-left:22px;border-left:1px solid #dce3ec;color:#526477;font-size:12px}.device i{width:7px;height:7px;border-radius:100%;background:#278774}.device.fail i{background:#ce773a}main{padding:30px 0 42px;min-height:72vh}main:focus{outline:none}.hero{position:relative;isolation:isolate;overflow:hidden;border:1px solid #cbdaf0;border-radius:17px;background:linear-gradient(110deg,#f2f6ff,#ecf3ff 55%,#deebff);padding:32px 37px}.hero:after{content:"";position:absolute;inset:0 0 0 42%;z-index:-1;background:url(network.webp) center/cover no-repeat;mask-image:linear-gradient(to right,transparent,#000 20%)}.hero h1{font-size:clamp(28px,4vw,45px);letter-spacing:-.045em;line-height:1.25;margin:12px 0 8px;color:#142c51}.eyebrow{font-weight:700;font-size:13px;color:#315791;display:flex;align-items:center;gap:9px}.hero .meta{margin:0 0 23px}.meta,.muted,small{color:#5b6d83}.buttons{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.ico{display:inline-block;vertical-align:middle;width:20px;height:20px;flex-shrink:0;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}.stats{margin-top:17px;display:grid;grid-template-columns:repeat(4,1fr);padding:19px 0;background:white;border:1px solid #dce4ee;border-radius:14px}.stat{padding:0 25px;border-right:1px solid #e3e9f0}.stat:last-child{border:0}.statlabel{display:flex;gap:7px;align-items:center;color:#5b6d83;font-size:13px}.statlabel svg{width:16px}.stat strong{font-size:28px;line-height:1.35;letter-spacing:-.045em;font-variant-numeric:tabular-nums}.stat small{margin-left:5px;font-size:12px}h2{font-size:22px;letter-spacing:-.035em;margin:0}h3{margin:0;font-size:17px}.sectionhead{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:29px 0 13px}.sectionhead a,.textbtn{color:#2759c5;font-size:14px}.modes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.mode{padding:19px 17px 18px;text-align:left;display:block;position:relative;border-radius:13px;border:1px solid #dbe3ee;background:white}.mode:hover,.paper:hover{border-color:#90afeb;background:#f7faff}.tileicon{width:38px;height:38px;display:inline-grid;place-items:center;border-radius:11px;background:#ebf1ff;color:#315fd3;margin-bottom:13px}.t1{background:#ecf5f6;color:#207c87}.t2{background:#f0edfe;color:#6954b4}.t3{background:#fff3e5;color:#a4691c}.mode .arrow{position:absolute;top:21px;right:17px;color:#71829b}.mode small{display:block;margin-top:3px;font-size:13px;font-weight:400}.papers{display:grid;grid-template-columns:1fr 1fr;gap:10px}.paper{display:flex;align-items:center;gap:15px;text-align:left;justify-content:flex-start;padding:15px 18px;border-radius:12px}.paper .tagno{font:600 17px/1.5 Consolas,monospace;color:#4b6286;background:#f1f5fa;border:1px solid #e1e8f2;padding:6px 8px;border-radius:8px}.paper small{display:block;font-size:12px;font-weight:400}.paper .arrow{margin-left:auto;color:#70839d}.arrow .ico{width:16px}.trail{display:inline-block;color:#5b6f8f;margin:0 0 15px;font-size:13px}.panel,.quiz,.results{background:white;border:1px solid #dbe3ed;border-radius:16px;padding:26px}.screen{max-width:850px;margin:auto}.screen h1{font-size:30px;line-height:1.3;margin:0 0 8px}.filters{display:flex;flex-wrap:wrap;align-items:end;gap:14px;margin:20px 0}.filters label{display:grid;gap:5px;font-size:13px;color:#4f6079}.filters select,.fill{background:white;border:1px solid #cbd6e3;border-radius:8px;min-height:44px;padding:8px 12px}.rows{border-top:1px solid #e0e7f0;margin-top:21px}.row{width:100%;border:0;border-radius:0;border-bottom:1px solid #e1e8f0;text-align:left;display:flex;justify-content:space-between;padding:13px 4px;font-size:15px}.row small{display:block;font-size:12px;font-weight:400}.quizhead,.subhead{display:flex;justify-content:space-between;align-items:center;gap:12px}.progress{height:5px;background:#e6edf7;border-radius:5px;margin:12px 0 20px;overflow:hidden}.progress i{height:100%;display:block;background:#3268e9}.stamp{display:inline-flex;color:#2b58b8;background:#edf3ff;font-size:12px;border-radius:6px;padding:3px 9px;font-weight:600}.quiz h2{font-size:clamp(20px,2.7vw,26px);line-height:1.55;margin:18px 0;overflow-wrap:anywhere}.option{display:flex;justify-content:flex-start;gap:14px;width:100%;text-align:left;min-height:52px;border-radius:10px;margin:9px 0;font-weight:500;overflow-wrap:anywhere}.letter{display:inline-grid;place-items:center;border:1px solid #d6dfec;width:27px;height:27px;border-radius:7px;font:600 14px Arial;flex-shrink:0}.chosen{border-color:#3467d9;background:#edf3ff}.chosen .letter{background:#3467d9;color:white;border-color:transparent}.option.good{background:#edf8f1;border-color:#6ca98c}.option.bad{background:#fcf0ee;border-color:#d9958a}.option:disabled{opacity:1}.optmark{margin-left:auto;font-size:13px;white-space:nowrap}.fill{display:block;width:100%;margin:4px 0 12px;font-size:16px}.feedback,.info{border-left:3px solid #477bd9;border-radius:5px;background:#f2f6ff;padding:13px 16px;margin:16px 0;overflow-wrap:anywhere}.feedback p,.info p{margin:5px 0}.feedback strong,.feedback small{display:block}.feedback small{font-weight:600;margin-top:13px}.quizfoot{margin-top:19px;padding-top:17px;border-top:1px solid #e3e9f1;display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}.source{font-size:12px;color:#62758a}.favorite{color:#375e9d;font-size:13px;padding:7px 10px}.favorite[aria-pressed=true]{color:#a3610a;background:#fff7e4}.favorite svg{width:16px}details{margin-top:18px}summary{cursor:pointer;font-weight:600;padding:10px}.sheet{display:flex;gap:6px;flex-wrap:wrap}.sheet button{font-size:13px;padding:4px;min-width:44px}.sheet .done{background:#e9f0ff}.sheet .here{outline:2px solid #467bdc}.score{color:#2359cf;font-size:48px;font-weight:750;line-height:1.3}.pages{display:flex;align-items:center;justify-content:space-between;margin-top:14px}.empty{text-align:center;padding:30px 5px}.empty .tileicon{margin-bottom:8px}.empty p{color:#5b6c82}.warning{color:#875515;font-size:13px}.time{font-variant-numeric:tabular-nums;font-weight:700;color:#254f9f}footer{border-top:1px solid #dce4ef;padding:18px 0 24px;display:flex;justify-content:space-between;align-items:center;color:#6a798e;font-size:12px}footer button{font-size:12px;background:none;border:0;color:#60728b}dialog{max-width:min(420px,92vw);border:1px solid #d4dfec;border-radius:16px;padding:24px;color:#20324c}dialog::backdrop{background:#12254466}dialog .buttons{justify-content:flex-end}#notice:not(:empty){position:fixed;bottom:18px;left:50%;transform:translateX(-50%);z-index:5;background:#203954;color:white;padding:10px 18px;border-radius:8px;max-width:90vw}
+@media(max-width:760px){.headwrap,main,footer{width:calc(100% - 32px)}.headwrap{gap:9px;min-height:62px}.brand-sub{display:none}.headwrap nav{gap:17px}.device{margin-left:6px;padding-left:10px}.device span{display:none}.hero{padding:25px}.hero:after{inset:0 -9% 0 43%;opacity:.75}.modes{grid-template-columns:repeat(2,1fr)}.stat{padding:0 15px}.papers{gap:8px}.paper{padding:12px;gap:10px}.mode{padding:16px}.quiz,.panel,.results{padding:20px}.hero h1{font-size:34px}}
+@media(max-width:520px){main{padding-top:18px}.headwrap nav{gap:14px}.headwrap nav a{font-size:13px}.device{display:none}.brand{font-size:20px;gap:6px}.brand img{width:30px;height:30px}.hero{padding:21px 17px}.hero:after{inset:-5% -28% 0 35%;opacity:.29;mask-image:linear-gradient(to right,transparent,#000 55%)}.hero h1{font-size:30px}.hero .meta{font-size:13px;margin-bottom:15px}.stats{grid-template-columns:repeat(2,1fr);padding:0}.stat{padding:13px 16px}.stat:nth-child(2){border-right:0}.stat:nth-child(-n+2){border-bottom:1px solid #e3e9f0}.stat strong{font-size:24px}.sectionhead{margin-top:22px}.sectionhead h2{font-size:20px}.papers{grid-template-columns:1fr}.mode{padding:14px}.mode small{font-size:12px}.modes{gap:9px}.quiz,.panel,.results{padding:16px}.filters{gap:9px}.filters label{flex:1;min-width:110px}.filters select{max-width:100%}.source{line-height:1.6}.quizfoot .buttons{width:100%;justify-content:space-between}.quizhead{font-size:14px}.option{padding:10px;gap:10px}.buttons button,.buttons .btn{padding:8px 13px}.screen h1{font-size:25px}.sectionhead .muted{font-size:12px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.paper-picker{border:1px solid #dbe3ee;border-radius:13px;background:white;margin:20px 0 0;padding:4px 15px}
+.paper-picker summary{font-size:17px;padding:12px 0;min-height:48px}
+.paper-picker summary small{margin-left:8px;font-size:12px;font-weight:400}
+.paper-picker .papers{margin:0 0 12px}
+.sheet button{gap:3px}
+.sheet .correct,.report-row summary.correct,.feedback.correct{color:#145c39;background:#e9f6ee;border-color:#83bc98}
+.sheet .incorrect,.report-row summary.incorrect,.feedback.incorrect{color:#952b30;background:#fceeed;border-color:#dca1a1}
+.report-row{margin-top:6px}
+.report-row summary{border-radius:8px}
+.feedback.unanswered{color:inherit;background:#f6f8fb;border-color:#c9d3df}
+
+/* 错题本：错误次数 */
+.row{align-items:center;gap:12px}.rowtext{flex:1;min-width:0}
+.misses{flex-shrink:0;white-space:nowrap;font-size:12px;font-weight:600;color:#952b30;background:#fceeed;border:1px solid #dca1a1;border-radius:999px;padding:2px 9px}
+/* 考试成绩：只看错题 */
+.seg{display:flex;gap:6px}.seg button{min-height:36px;padding:5px 12px;font-size:13px}
+.seg button[aria-pressed=true]{background:#2457d8;color:white;border-color:#2457d8}
+.review.only-wrong .report-row:not(.incorrect){display:none}
+.nowrong{display:none}.review.only-wrong .nowrong{display:block}.review .report-row.incorrect~.nowrong{display:none}
+@media(max-width:520px){.sectionhead:has(.seg){flex-wrap:wrap}}
+
+/* 题库练习方式选项与开始按钮 */
+.practice-setup{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:12px}
+.mode-switch{display:inline-flex;gap:8px}
+.mode-opt{color:#4f6079}
+.mode-opt.chosen{border-color:#2457d8;background:#edf3ff;color:#1d4ed8;box-shadow:inset 0 0 0 1px #2457d8}
+@media(max-width:520px){.practice-setup{display:grid;grid-template-columns:1fr;gap:10px}.mode-switch{display:grid;grid-template-columns:1fr 1fr}.start-btn{width:100%}}
+
+
+/* 原卷列表卡片网格 */
+.paper-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:16px}
+.paper-card{display:flex;align-items:center;gap:14px;padding:16px 18px;border:1px solid #dbe3ee;border-radius:13px;background:white;transition:border-color .15s,background .15s}
+.paper-card:hover{border-color:#90afeb;background:#f7faff}
+.paper-tag{font:700 18px/1.4 Consolas,monospace;color:#2457d8;background:#edf3ff;border:1px solid #cbdaf0;padding:6px 10px;border-radius:8px;flex-shrink:0}
+.paper-body{flex:1;min-width:0}
+.paper-body h3{margin:0 0 4px;font-size:16px;color:#172b46}
+.paper-body small{color:#5b6d83;font-size:12px}
+.paper-arrow{color:#70839d;margin-left:auto}
+
+/* 整卷浏览与原卷头部导航 */
+.paper-nav{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;margin-bottom:12px}
+.paper-selector select{min-height:38px;padding:6px 10px;font-size:13px}
+.bank-bar{display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:14px;margin:16px 0}
+.bank-actions{margin-left:auto}
+
+/* 题目卡片（错题本、整卷浏览、收藏） */
+.question-card-list{border-top:1px solid #e0e7f0;margin-top:16px}
+.q-card{display:block;background:white;border:1px solid #dce4ee;border-radius:14px;padding:18px 20px;margin-top:14px;box-shadow:0 1px 3px rgba(0,0,0,.02)}
+.q-head{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:12px}
+.q-meta{font-size:13px;color:#5b6d83;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.q-actions{display:flex;gap:8px;align-items:center;margin-left:auto}
+.btn-sm{min-height:32px;padding:4px 10px;font-size:12px;border-radius:6px}
+.q-stem{font-size:16px;line-height:1.6;margin:0 0 12px;color:#172b46;word-break:break-word}
+
+/* 选项展示 */
+.q-options{display:grid;gap:8px;margin:12px 0}
+.q-opt{display:flex;align-items:flex-start;gap:12px;padding:10px 14px;border:1px solid #dce4ee;border-radius:9px;background:#fafbfc;font-size:14px;line-height:1.55}
+.q-opt .opttext{flex:1;word-break:break-word}
+.q-opt.good{background:#edf8f1;border-color:#7bc49b;color:#145c39}
+.q-opt.bad{background:#fdf0ee;border-color:#e59991;color:#952b30}
+.q-opt .optmark{margin-left:auto;font-size:12px;font-weight:600;white-space:nowrap;padding-left:8px}
+.q-opt.good .optmark{color:#145c39}
+.q-opt.bad .optmark{color:#952b30}
+
+/* 填空题答案 */
+.q-blanks{display:grid;gap:6px;margin:10px 0;background:#fafbfc;padding:10px 14px;border-radius:8px;border:1px solid #e0e6ef;font-size:14px}
+.q-blank-row{display:flex;flex-wrap:wrap;gap:8px}
+
+/* 答案解析框 */
+.q-ans-box{margin-top:12px;padding:12px 16px;background:#f3f7fd;border-left:3px solid #2457d8;border-radius:6px;font-size:13px;line-height:1.6}
+.q-ans-box p{margin:4px 0}
+.correct-text{color:#145c39;font-weight:700}
+.q-exp{color:#355382;margin-top:6px}
+.q-review-tip{color:#875515;margin-top:6px}
+
+/* 逐题回顾展开体 */
+.report-q-body{padding:8px 6px 14px}
+.q-stem-row{display:flex;align-items:flex-start;gap:8px;margin-bottom:10px;font-size:15px;line-height:1.55;font-weight:600}
+.q-stem-text{flex:1}
+
+@media(max-width:640px){
+ .paper-grid{grid-template-columns:1fr}
+ .q-head{flex-direction:column;align-items:flex-start}
+ .q-actions{margin-left:0;width:100%;justify-content:flex-end}
+ .q-card{padding:14px 15px}
+ .bank-actions{width:100%}
+ .bank-actions button{width:100%}
+}
+
+
+.q-head-badges{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.status-badge{font-size:12px;font-weight:600;border-radius:999px;padding:2px 9px;white-space:nowrap}
+.status-badge.solved{color:#145c39;background:#edf8f1;border:1px solid #7bc49b}
+.text-good{color:#145c39;font-weight:600}
+.text-bad{color:#952b30;font-weight:600}
+
+/* 微机原理专用：引脚上划线、汇编代码块、勘误徽章与结构化解析 */
+.ov{text-decoration:overline;text-decoration-thickness:1.4px;text-underline-offset:0}
+.q-code{margin:10px 0 14px;padding:12px 15px;background:#f5f8fd;border:1px solid #dbe4f0;border-radius:9px;font:14px/1.6 Consolas,"JetBrains Mono","Courier New",monospace;color:#162a47;overflow-x:auto;white-space:pre}
+.badge-errata{color:#952b30;background:#fdf0ee;border:1px solid #e59991}
+.badge-note{color:#875515;background:#fff7e4;border:1px solid #e6c68a}
+.exp-block{margin-top:8px;padding-top:8px;border-top:1px dashed #d3dfef;display:grid;gap:4px}
+.exp-block p{margin:2px 0;font-size:13px;line-height:1.65;color:#2c4364}
+.exp-block .exp-errata{color:#952b30;background:#fdf3f2;border:1px solid #ecc0bc;border-radius:6px;padding:6px 10px;margin:4px 0}
+.paper-card.disabled-paper{opacity:.68;background:#f7f9fc;cursor:default}
+.paper-card.disabled-paper:hover{border-color:#dbe3ee;background:#f7f9fc}
+.paper-card.disabled-paper .paper-tag{color:#6a7b91;background:#edf1f6;border-color:#d8e0eb}
+.bank-note{margin-top:14px;font-size:13px;color:#5b6d83;background:#f4f7fc;border:1px solid #dfe7f2;border-radius:10px;padding:10px 14px}
